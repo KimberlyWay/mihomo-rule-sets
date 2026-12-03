@@ -67,6 +67,9 @@ tun:
   enable: true
   stack: gvisor
   auto-route: true
+  inet4-route-address:
+    - 0.0.0.0/1
+    - 128.0.0.0/1
   auto-detect-interface: true
   dns-hijack:
     - any:53
