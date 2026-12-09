@@ -149,6 +149,9 @@ dns:
     rule-set:youtube:
       - https://8.8.8.8/dns-query#▶️ YouTube
       - https://94.140.14.14/dns-query#▶️ YouTube
+    rule-set:google-domains,google-inline:
+      - https://8.8.8.8/dns-query#🔎 Google
+      - https://94.140.14.14/dns-query#🔎 Google
     rule-set:twitch:
       - https://8.8.8.8/dns-query#👾 Twitch
       - https://94.140.14.14/dns-query#👾 Twitch
@@ -188,6 +191,7 @@ proxy-groups:
       - 🇷🇺 Без VPN
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -195,8 +199,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -210,6 +216,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -217,8 +224,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -232,6 +241,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -239,8 +249,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -254,6 +266,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -261,8 +274,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -276,6 +291,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -283,8 +299,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -298,6 +316,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -305,8 +324,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -320,6 +341,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -327,8 +349,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -342,6 +366,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -349,8 +374,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -364,6 +391,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -371,8 +399,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
       
@@ -386,6 +416,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -393,8 +424,35 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
+      - 🇷🇺 Россия
+      - ֎ Codex
+
+  - name: 🔎 Google
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+    type: select
+    remnawave:
+      include-proxies: false
+    proxies:
+      - 🇷🇺 Без VPN
+      - 🧠 Умный выбор
+      - 🎲 Любой доступный сервер
+      - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
+      - 🇳🇱 Нидерланды
+      - 🇫🇮 Финляндия
+      - 🇩🇪 Германия
+      - Германия 2 🇩🇪
+      - 🇫🇷 Франция
+      - 🇪🇪 Эстония
+      - 🇸🇪 Швеция
+      - 🇵🇱 Польша
+      - 🇱🇻 Латвия
+      - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -408,6 +466,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -415,8 +474,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -430,6 +491,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -437,8 +499,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -452,6 +516,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -459,8 +524,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -482,6 +549,7 @@ proxy-groups:
       - 🧠 Умный выбор
       - 🎲 Любой доступный сервер
       - 🚫 Недоступные сайты
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -489,8 +557,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
       - 🇷🇺 Россия
       - ֎ Codex
 
@@ -505,6 +575,20 @@ proxy-groups:
   # ===== FAILOVER: строгий приоритет, первый в списке пока он жив =====
   # Метки в именах прокси: ⚡ = прямой хост (скрытый дубль хоста в панели), 🤝 = резерв через X.
   # ⚡ нужна, чтобы Remnawave не дописывал ^~2~^ к одинаковым названиям. Не убирайте её ни в панели, ни здесь.
+  - name: 🇬🇧 Великобритания
+    type: fallback
+    remnawave:
+      include-proxies: false
+    proxies:
+      - Великобритания 🇬🇧 ⚡
+      - Великобритания 🇬🇧🤝🇷🇺
+    url: "https://www.gstatic.com/generate_204"
+    interval: 10
+    timeout: 5000
+    lazy: true
+    interrupt-exist-connections: true
+    hidden: true
+
   - name: 🇳🇱 Нидерланды
     type: fallback
     remnawave:
@@ -589,6 +673,20 @@ proxy-groups:
     interrupt-exist-connections: true
     hidden: true
 
+  - name: 🇵🇱 Польша
+    type: fallback
+    remnawave:
+      include-proxies: false
+    proxies:
+      - Польша 🇵🇱 ⚡
+      - Польша 🇵🇱🤝🇷🇺
+    url: "https://www.gstatic.com/generate_204"
+    interval: 10
+    timeout: 5000
+    lazy: true
+    interrupt-exist-connections: true
+    hidden: true
+
   - name: 🇱🇻 Латвия
     type: fallback
     remnawave:
@@ -596,6 +694,20 @@ proxy-groups:
     proxies:
       - Латвия 🇱🇻 ⚡
       - Латвия 🇱🇻🤝🇷🇺
+    url: "https://www.gstatic.com/generate_204"
+    interval: 10
+    timeout: 5000
+    lazy: true
+    interrupt-exist-connections: true
+    hidden: true
+
+  - name: 🇭🇰 Азия
+    type: fallback
+    remnawave:
+      include-proxies: false
+    proxies:
+      - Азия 🇭🇰 ⚡
+      - Азия 🇭🇰🤝🇷🇺
     url: "https://www.gstatic.com/generate_204"
     interval: 10
     timeout: 5000
@@ -640,6 +752,7 @@ proxy-groups:
     remnawave:
       include-proxies: false
     proxies:
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -647,8 +760,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
     url: "https://www.gstatic.com/generate_204"
     interval: 30
     timeout: 5000
@@ -662,6 +777,7 @@ proxy-groups:
     remnawave:
       include-proxies: false
     proxies:
+      - 🇬🇧 Великобритания
       - 🇳🇱 Нидерланды
       - 🇫🇮 Финляндия
       - 🇩🇪 Германия
@@ -669,8 +785,10 @@ proxy-groups:
       - 🇫🇷 Франция
       - 🇪🇪 Эстония
       - 🇸🇪 Швеция
+      - 🇵🇱 Польша
       - 🇱🇻 Латвия
       - Латвия 2 🇱🇻
+      - 🇭🇰 Азия
     url: "https://www.gstatic.com/generate_204"
     interval: 30
     timeout: 5000
@@ -777,6 +895,40 @@ rule-providers:
     path: ./rule-sets/ru-inside.lst
 
   # === Провайдеры новых сервисов ===
+  google-domains:
+    type: http
+    proxy: 🚫 Недоступные сайты
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs
+    path: ./rule-sets/google-domains.mrs
+  google-ips:
+    type: http
+    proxy: 🚫 Недоступные сайты
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs
+    path: ./rule-sets/google-ips.mrs
+  # Домены Google, которых нет в google.mrs
+  google-inline:
+    type: inline
+    behavior: domain
+    payload:
+      - "+.abc.xyz"
+      - "+.googlehosted.com"
+      - "+.waymo.com"
+      - "+.virustotal.com"
+      - "+.mandiant.com"
+      - "+.looker.com"
+      - "+.ampproject.org"
+      - "+.ampproject.net"
+      - "+.angular.dev"
+      - "+.angular.io"
+      - "+.qwiklabs.com"
+      - "+.wearos.com"
+      - "+.googleweblight.com"
   youtube:
     type: http
     proxy: 🚫 Недоступные сайты
@@ -1377,6 +1529,14 @@ rules:
   # 🤖 Нейросети (Провайдер ai содержит ChatGPT, Claude, Midjourney, Gemini/AI Studio/DeepMind, Bing и кучу других)
   - RULE-SET,ai,🤖 Нейросети
   - RULE-SET,ai-inline,🤖 Нейросети 
+
+  # 🔎 Google (все остальные сервисы Google; YouTube и Gemini выше — в своих селекторах)
+  - RULE-SET,google-domains,🔎 Google
+  - RULE-SET,google-inline,🔎 Google
+  - RULE-SET,google-ips,🔎 Google,no-resolve
+  - PROCESS-NAME-REGEX,(?i)^com\.google\..*,🔎 Google
+  - PROCESS-NAME,com.android.vending,🔎 Google
+  - PROCESS-NAME,GoogleDriveFS.exe,🔎 Google
 
   # ☁️ Cloudflare
   - RULE-SET,cloudflare-ips,☁️ Cloudflare
