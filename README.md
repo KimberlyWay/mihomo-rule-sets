@@ -1,8 +1,8 @@
-<picture>
+<p><picture>
   <source media="(max-width: 600px)" srcset="docs/banner-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
   <img src="docs/banner-light.svg" width="100%" alt="Mihomo для России: шаблон маршрутизации для Remnawave">
-</picture>
+</picture></p>
 
 Шаблон конфигурации [Mihomo](https://github.com/MetaCubeX/mihomo) (Clash) для панели [Remnawave](https://github.com/remnawave/panel). Он раскладывает трафик по сервисам, а списки сайтов и адресов обновляет сам раз в сутки.
 
